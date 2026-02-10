@@ -1,0 +1,86 @@
+#judul-utama {
+    color: rgb(54, 145, 202);
+    font-size: x-large;
+}
+
+#subjudul{
+    font-size: small;
+    color : red;
+    text-align: center;
+}
+
+.deskripsi{
+    background-color: ;
+}
+
+.note {
+    font-style: italic;
+    color: orangered;
+    font-size: 18px;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+
+.foto {
+    display: flex;
+    max-width: 900px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+
+.sidebar {
+    flex: 1;
+    background-color: #15a9c0;
+    padding: 20px;
+    border-right: 2px solid #ffffff;
+}
+
+
+.judul-cv {
+    flex: 2;
+    padding: 20px;
+}
+
+h1 {
+    color: rgb(39, 39, 113);
+    text-align: center;
+    margin-top: 0;
+}
+
+h3 {
+    color: #f9f9f9;
+    border-bottom: 1px solid #5e0707;
+    padding-bottom: 5px;
+}
+
+p {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
+}
+
+ul {
+    margin-left: 20px;
+}
+
+li {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+img {
+    display: block;
+    margin: 0 auto 20px auto;
+    border-radius: 50%; 
+    border: 3px solid #1fc6dc;
+}
+
